@@ -14,10 +14,10 @@ We are a working-class collective of writers, journalists, historians, and techn
 <tr>
 <td width="50%">
 
-### 🔍 OpenOSINT
-Real-time world OSINT intelligence platform. Powered by [`opentir`](https://github.com/Postdated/opentir).
+### 🔍 opentir
+The intelligence engine behind our OSINT work.
 
-[`Postdated/OpenOSINT`](https://github.com/Postdated/OpenOSINT) · [`Postdated/OpenOSINTWeb`](https://github.com/Postdated/OpenOSINTWeb)
+[`Postdated/opentir`](https://github.com/Postdated/opentir)
 
 </td>
 <td width="50%">
@@ -44,21 +44,6 @@ Mapping the neural history of decentralized communication through the internet.
 An open-graph archive of decentralized human communication across the internet.
 
 [`Postdated/Syllogex`](https://github.com/Postdated/Syllogex)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 📰 Blocks
-A WordPress theme built for news publishers — fast, clean, and content-first.
-
-[`Postdated/Blocks`](https://github.com/Postdated/Blocks)
-
-</td>
-<td width="50%">
-
-&nbsp;
 
 </td>
 </tr>
