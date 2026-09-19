@@ -1,19 +1,21 @@
 # Postdated
 
-### Building tools for a transparent, decentralized internet.
+### A newsroom reporting on the news and advancing the technology of tomorrow's news.
 
-We develop open-source software at the intersection of OSINT, decentralized communication, and digital transparency. Our projects help people understand and navigate the evolving landscape of online information.
+We are a working-class collective of writers, journalists, historians, and technologists documenting the world as we experience it. Founded by Penelope Rose in 2023, Postdated grew from a poetry blog into a full newsroom — reporting on the stories mainstream dialogue neglects, and building the open-source tools that power independent publishing.
+
+**[Read our story →](https://postdated.substack.com/about)**
 
 ---
 
-## What We're Working On
+## Our Tools
 
 <table>
 <tr>
 <td width="50%">
 
 ### 🔍 OpenOSINT
-Real-time world OSINT intelligence platform.
+Real-time world OSINT intelligence platform. Powered by [`opentir`](https://github.com/Postdated/opentir).
 
 [`Postdated/OpenOSINT`](https://github.com/Postdated/OpenOSINT) · [`Postdated/OpenOSINTWeb`](https://github.com/Postdated/OpenOSINTWeb)
 
@@ -64,9 +66,9 @@ A WordPress theme built for news publishers — fast, clean, and content-first.
 
 ---
 
-## Get Involved
+## Join Us
 
-All of our projects are open source and we welcome contributions. Pick something that interests you, open an issue, and start building.
+Our writers aim to destigmatize harm, housing insecurity, substance dependence, and educational availability. Every week we curate topics and podcasts discussing real-world topics — the ones that matter to working people but get left out of the mainstream.
 
-**[postdated.org](https://postdated.org)** · **[hello@postdated.org](mailto:hello@postdated.org)**
+**[postdated.substack.com](https://postdated.substack.com)** · **[postdated.org](https://postdated.org)** · **[hello@postdated.org](mailto:hello@postdated.org)**
 
