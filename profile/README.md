@@ -29,7 +29,7 @@ journalism is a public good. our founder began as an independent journalist. our
 | | |
 |---|---|
 | **Newsk** | news, decentralized and free. [labsbytir/Newsk](https://github.com/labsbytir/Newsk) |
-| **Harvy** | finds what's happening so you can experiment against your use case. [trytir.com/harvy](https://trytir.com/harvy/) |
+| **Particles** | finds what's happening so you can experiment against your use case. [labsbytir/Particles](https://github.com/labsbytir/Particles) |
 
 ## founder
 
